@@ -1,0 +1,56 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ==========================
+# IDEs
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# Operating System
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Generated Project Data
+# ==========================
+
+Data/
+input files/
+
+# SQLite Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# ==========================
+# Python Packaging
+# ==========================
+
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Misc
+# ==========================
+
+.pytest_cache/
+.mypy_cache/
